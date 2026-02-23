@@ -1,0 +1,27 @@
+# Mac
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+venv/
+.venv/
+
+# Data (usually big/private)
+Data/
+*.csv
+*.parquet
+*.feather
+
+# Models / outputs
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.ckpt
+outputs/
+runs/
